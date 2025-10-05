@@ -1,0 +1,138 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aquamarine;
+
+}
+.box{
+    
+    display: flex;
+    flex-direction: column;
+   max-height: 950px;
+   min-height: 450px;
+    width: 700px;
+    background-color: aliceblue;
+    border-radius: 50px;
+
+}
+h1{
+    font-size: 36px;
+    font-weight: 700;
+    font-family: sans-serif;
+    letter-spacing: 3px;
+}
+i{
+    font-size: 40px;
+   
+}
+.box1{
+    display: flex;
+    flex-direction: row;
+    gap: 13px;
+
+}
+.fine{
+    padding: 40px;
+}
+.box2{
+    position: relative;
+    
+}
+input{
+    width: 600px;
+    height: 90px;
+   border-radius: 50px;
+    border: none;
+    background-color: rgba(128, 128, 128, 0.158);
+    font-size: 20px;
+    font-weight: 500;
+    font-family: sans-serif;
+    padding-left: 40px;
+    margin-top: 20px;
+    outline: none;
+}
+button{
+    position: absolute;
+    height: 90px;
+    width: 180px;
+    right: 20px;
+    border: none;
+     margin-top: 20px;
+    border-radius: 50px;
+    font-weight: 500;
+    font-family: sans-serif;
+    font-size: 20px;
+    background-color: rgba(255, 68, 0, 0.877);
+    color: white;
+
+}
+/* .d{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    height: 100vh;
+    width: 600px;
+    display: none;
+
+}
+.theme{
+    display: flex;
+    gap: 15px;
+}
+.d1{
+    height: 40px;
+    width: 40px;
+    background-color: rgb(20, 152, 8);
+    border-radius: 50px;
+} */
+ul li{
+    position: relative;
+    list-style: none;
+    font-size: 24px;
+    padding:  12px 8px 12px 50px;
+    user-select: none;
+    cursor: pointer;
+    font-family: monospace;
+    font-weight: 700;
+}
+ul li::before{
+    content: "";
+    position: absolute;
+    height: 28px;
+    width: 28px;
+    border-radius: 50%;
+    background-image: url(images/circle-line.png);
+    background-size: cover;
+    background-position: center;
+    top: 12px;
+    left: 8px;
+    position: absolute;
+}
+ul li span{
+    position: absolute;
+    right: 0;
+    top: 5px;
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+    color:#555;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 50%;
+
+}
+ul li span:hover{
+background: #edeef0;
+}
+ul{
+    margin-top: 20px;
+}
